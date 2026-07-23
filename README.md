@@ -1,1 +1,1 @@
-# letsgopayit
+# payit-campaign
